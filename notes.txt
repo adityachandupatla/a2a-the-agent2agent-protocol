@@ -1,0 +1,42 @@
+
+Leading industry standard by Google + IBM (see image in directory)
+
+Note: A2A complements MCP
+
+IBM's Agent Communication Protocol was merged into A2A.
+
+A2A capabilities:
+
+	- Discovery: agents must advertise their capabilities so clients know when and how to utilize them for specific tasks.
+
+		(see screenshot in current directory)
+
+	- Negotiation: clients and agents need to agree on communication methods like text, forms, iframe, or audio/video to ensure proper user interaction.
+
+		- Synchronous
+		- Async
+		- Streaming
+		- Push Notifications
+
+	- Task and state management: clients and agents need mechanisms to communicate task status, changes and dependencies throughout task execution.
+
+	- Collaboration: clients and agents must support dynamic interaction, enabling agents to request clarifications, information, or sub-actions from client, other agents, or users.
+
+Note: MCP's purpose is to connect agents to tools, APIs, and resources. 
+
+A2A uses standard web technologies like HTTP, JSON-RPC, gRPC and SSE (Server Sent Events) to communicate between independent systems.
+
+Productionizing agent:
+
+- Storage and file management
+- Deployment requirement
+- LLM inference integration
+- Security and authentication
+- Vector Database for RAG
+- End User Facing Interface
+
+Common solution for the above: Agent Stack by IBM. Feature:
+- Open source under linux foundation
+- No vendor lock in
+- Framework agnostic
+- Simplified agent deployment
